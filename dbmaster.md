@@ -4,10 +4,6 @@
 
 
 ***
-***
-***
-***
-***
 ## Functions
 
 
@@ -18,10 +14,6 @@
 
 
 
-***
-***
-***
-***
 ***
 ## `open()` class and its methods
 > * `open( fileName, *createFormatting, *fillerByte )`
