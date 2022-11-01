@@ -24,7 +24,7 @@
 ***
 ***
 ## `open()` class and its methods
-> * ###### `open( fileName, *createFormatting, *fillerByte )`
+> * `open( fileName, *createFormatting, *fillerByte )`
 
 
 ### When creating the object
@@ -42,7 +42,7 @@
 
 
 ### `insert()`
-> * ###### `insert( insertParameters )`
+> * `insert( insertParameters )`
 
 > ![image](https://user-images.githubusercontent.com/39991711/199343494-d7eccb0b-a8e4-4abb-ad8f-7491f9923c31.png)
 >
